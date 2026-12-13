@@ -1,0 +1,34 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+*.tsbuildinfo
+.cache/
+test-results/
+
+# Next.js output
+out/
+.vercel/
+next-env.d.ts
+
+# Local environment and secrets
+.env.local
+.env.*.local
+*.pem
+
+# Debug and test artifacts
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+playwright-report/
+blob-report/
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db

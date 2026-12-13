@@ -1,0 +1,50 @@
+{
+  "name": "prospectiq",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack --hostname 0.0.0.0",
+    "build": "next build --webpack",
+    "start": "next start --hostname 0.0.0.0",
+    "worker:dev": "node --watch --import tsx worker/index.ts",
+    "worker:start": "node --import tsx worker/index.ts",
+    "db:init": "node --import tsx scripts/init-db.ts",
+    "check:config": "node --import tsx scripts/check-config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "smoke:live": "node --import tsx scripts/live-smoke.ts",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "format": "prettier --write app components lib worker scripts tests *.ts *.mjs *.json",
+    "inspect:run": "node --import tsx scripts/inspect-run.ts",
+    "check:gemini": "node --import tsx scripts/check-gemini.ts",
+    "audit:run": "node --import tsx scripts/audit-run.ts",
+    "assign:run": "node --import tsx scripts/assign-run.ts"
+  },
+  "dependencies": {
+    "@next/env": "^16.5.1",
+    "dotenv": "^18.0.10",
+    "ipaddr.js": "^2.5.0",
+    "mongodb": "^7.10.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tldts": "^7.6.7",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "mongodb-memory-server": "^12.0.0",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
